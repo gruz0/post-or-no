@@ -39,6 +39,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md) for project scripts, checks and deploymen
 
 ## About the author
 
-I'm [Alexander Kadyrov](https://www.linkedin.com/in/alexanderkadyrov/), a software engineer based in Dubai. I build AI solutions and MVPs, and work with founders as a fractional CTO. Post or No is one of the small experiments I build for fun; I also build [internal tools](https://alexkadyrov.com/services/internal-tools) that are not left to a coin flip.
+I'm [Alexander Kadyrov](https://alexkadyrov.com/), a founding engineer based in Dubai with 20+ years of shipping software. I take a product from the first user conversation to production, without a manager. Post or No is one of the small experiments I build for fun.
 
-If you need something similar for your business, [book a call](https://cal.com/alexkadyrov/startups) or message me on LinkedIn.
+**I'm open to founding engineer roles.** I'm looking for an early startup with a problem worth solving, where I own a part of the product end to end. If that's you, [email me](mailto:hi@alexkadyrov.com?subject=Founding%20engineer%20role) or message me on [LinkedIn](https://www.linkedin.com/in/alexanderkadyrov/). In the meantime I take on short projects, including [internal tools](https://alexkadyrov.com/services/internal-tools) that are not left to a coin flip.
+
+I'm also building [Say42](https://say42.com/?utm_source=post-or-no&utm_medium=readme), which helps you post on social media every day, even when your week gets busy.
