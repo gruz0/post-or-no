@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.0](https://github.com/gruz0/post-or-no/compare/v1.1.0...v1.2.0) (2026-12-15)
+
+
+### Features
+
+* add a favicon that shows what the app does ([#4](https://github.com/gruz0/post-or-no/issues/4)) ([8148adb](https://github.com/gruz0/post-or-no/commit/8148adbd2d7c736985efdf1e2e0002fb7dd81996))
+
 ## [1.1.0](https://github.com/gruz0/post-or-no/compare/v1.0.0...v1.1.0) (2026-12-15)
 
 
