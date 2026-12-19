@@ -1,5 +1,12 @@
 # Changelog
 
+## [1.2.1](https://github.com/gruz0/post-or-no/compare/v1.2.0...v1.2.1) (2026-12-19)
+
+
+### Bug Fixes
+
+* add the Google Search Console verification file ([#7](https://github.com/gruz0/post-or-no/issues/7)) ([bc1490d](https://github.com/gruz0/post-or-no/commit/bc1490d3e124b1994dcab7412c564f782e431f40))
+
 ## [1.2.0](https://github.com/gruz0/post-or-no/compare/v1.1.0...v1.2.0) (2026-12-15)
 
 
